@@ -55,3 +55,13 @@ SHA-256 của tệp JSON:
 No reuse license is granted by this repository. Public availability does not itself grant permission to reproduce or redistribute the material. Third-party names, sources, and marks remain with their respective rights holders.
 
 Kho lưu trữ này không cấp giấy phép tái sử dụng. Việc công khai không tự tạo quyền sao chép hoặc phân phối lại nội dung. Tên gọi, nguồn dẫn và nhãn hiệu của bên thứ ba vẫn thuộc chủ thể quyền tương ứng.
+
+## Bản biên tập trên Zenodo / Edited edition on Zenodo
+
+Bản biên tập **1.1.0-local**, được phát triển từ nguồn trong repository này, đã được lưu trên Zenodo. The edited edition **1.1.0-local**, derived from this repository, is archived on Zenodo.
+
+- DOI: [10.5281/zenodo.24715144](https://doi.org/10.5281/zenodo.24715144)
+
+DOI này định danh bản biên tập trên Zenodo, không phải các tệp nguồn giữ nguyên trong repository. Khi sử dụng nội dung đã biên tập, trích dẫn bản Zenodo; khi cần xác định chính xác nguồn, dẫn thêm commit Git tương ứng. Phạm vi quyền của bản Zenodo không thay đổi điều kiện tái sử dụng của repository hoặc tài liệu bên thứ ba.
+
+This DOI identifies the edited Zenodo edition, not the unchanged repository source files. Cite the Zenodo edition for the edited text and the relevant Git commit for exact source provenance. The Zenodo rights statement does not change this repository's or third-party reuse terms.
